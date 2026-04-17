@@ -1,5 +1,6 @@
 package org.example.project.screens
 
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -12,14 +13,24 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.viewmodel.compose.viewModel
+import org.example.project.navigation.PlantsViewModel
 
 @Composable
-fun Pantalla2Screen(navigateBack: () -> Unit) {
+fun PlantsLevel(navigateBack: () -> Unit) {
+    val vm: PlantsViewModel = viewModel { PlantsViewModel() }
+
     Column(modifier = Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center
     ) {
-        Text("Pantalla 2", style = MaterialTheme.typography.headlineMedium)
+        Text("Fusion Level", style = MaterialTheme.typography.headlineMedium)
         Spacer(Modifier.height(24.dp))
         Button(onClick = navigateBack) { Text("Volver") }
     }
+
+
+
+
+
+
 }

@@ -14,13 +14,15 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
 @Composable
-fun Pantalla1Screen(navigateTo2: () -> Unit, navigateTo3: () -> Unit) {
+fun Menu(navigateTo2: () -> Unit, navigateTo3: () -> Unit, navigateTo4: ()-> Unit) {
     Column(modifier = Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center) {
-        Text("Pantalla 1", style = MaterialTheme.typography.headlineMedium)
+        Text("Main menu", style = MaterialTheme.typography.headlineMedium)
         Spacer(Modifier.height(24.dp))
-        Button(onClick = navigateTo2) { Text("Ir a Pantalla2") }
+        Button(onClick = navigateTo2) { Text("Plants mode") }
         Spacer(Modifier.height(8.dp))
-        Button(onClick = navigateTo3) { Text("Ir a Pantalla3") }
+        Button(onClick = navigateTo3) { Text("Zombie mode") }
+        Spacer( Modifier.height(8.dp))
+        Button(onClick = navigateTo4){ Text("Fusion Level") }
     }
 }
